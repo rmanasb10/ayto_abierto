@@ -6,14 +6,26 @@
 /**
  * Import dependencies
  */
-@use "dependencies";
+@use 'dependencies';
 
-/**
- * Import layouts
- * It's a best practice to use a different partial for each page
- */
+@use 'settings/variables';
+@use 'settings/themes';
+@use 'tools/mixins';
+@use 'tools/functions';
+@use 'generic/reset';
+@use 'elements/page';
+@use 'components/cabecera';
+@use 'components/cartel';
+@use 'components/articulo';
+@use 'components/formulario';
+@use 'components/marca';
+@use 'components/navegacion';
+@use 'components/ponentes';
+@use 'components/pie';
+@use 'components/programa';
+@use 'components/redes';
 
-@use "layouts/home";
+@layer reset, pagina-inicio, pagina-ponente, pagina-articulo, pagina-programa;
 
 /**
  * Do NOT include anything else in this file!

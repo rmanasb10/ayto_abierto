@@ -1,8 +1,8 @@
 {
-  "name": "uoc-boilerplate",
-  "version": "3.14.0",
-  "private": true,
-  "description": "Boilerplate for Advanced HTML/CSS Tools UOC students",
+  "name": "ayto_abierto",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Proyecto educativo de una aplicación web de eventos para un ayuntamiento",
   "scripts": {
     "parcel:serve": "parcel -p 8123 --target web",
     "parcel:build": "parcel build --target web --no-source-maps --no-cache",
@@ -13,11 +13,16 @@
     "prettier": "prettier --check \"src/**/*{.html,js,json,md,scss}\"",
     "stylelint": "stylelint src/**/*.scss"
   },
+  "source": [
+      "src/index.html",
+      "src/events/colaboradores.html",
+      "src/events/ponencias/1.html",
+      "src/events/programa.html"
+    ],
   "targets": {
     "web": {
       "context": "browser",
-      "publicUrl": "./",
-      "source": "src/index.html",
+      "publicUrl": "/",
       "engines": {
         "browsers": "last 2 versions, > 0.5%, not dead"
       }
@@ -25,17 +30,14 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/uoc-advanced-html-css/uoc-boilerplate.git"
+    "url": "git+https://github.com/rmanasn10/ayto_abierto.git"
   },
   "author": {
-    "name": "Jordi Tarrida",
-    "email": "jorditarrida@uoc.edu"
+    "name": "Rodrigo Mañas Barceló",
+    "email": "rmanasb@uoc.edu"
   },
-  "license": "MIT",
-  "bugs": {
-    "url": "https://github.com/uoc-advanced-html-css/uoc-boilerplate/issues"
-  },
-  "homepage": "https://github.com/uoc-advanced-html-css/uoc-boilerplate#readme",
+  "license": "",
+  "homepage": "https://github.com/rmanasb10/ayto_abierto#readme",
   "devDependencies": {
     "@parcel/transformer-sass": "^2.16.4",
     "autoprefixer": "^10.5.5",

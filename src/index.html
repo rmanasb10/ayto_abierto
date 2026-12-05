@@ -1,36 +1,87 @@
 <!doctype html>
-
-<html>
+<html lang="es">
   <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width" />
-    <link rel="stylesheet" type="text/css" href="./assets/styles/main.scss" />
-    <!-- do not remove this line! -->
-    <title>UOC Boilerplate</title>
-  </head>
-  <body>
-    <div class="uoc-container">
-      <picture>
-        <source
-          srcset="./assets/images/logo.png?as=webp&width=350"
-          type="image/webp"
-        />
-        <img
-          src="./assets/images/logo.png?width=350"
-          alt="Universitat Oberta de Catalunya"
-          class="uoc-logo"
-        />
-      </picture>
-      <h1 class="uoc-title">Hello, UOC!</h1>
-      <p>
-        This is a starter template for the Advanced HTML and CSS Tools courses
-        from the Master's Program in Multimedia Applications and the Master's
-        Program in Web App and Website Development at the Universitat Oberta de
-        Catalunya.
-      </p>
-    </div>
-    <include src="./views/footer.html"></include>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>I Jornada Literaria — Ayuntamiento de Villasecoya</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./assets/styles/main.scss" />
     <script type="module" src="./assets/scripts/main.js"></script>
-    <!-- do not remove this line! -->
+  </head>
+  <body class="pagina pagina--inicio">
+    <include src="./views/header.html"></include>
+    <main class="cartel">
+      <section class="cartel__mensaje">
+        <h1 class="cartel__titulo">I Jornada Literaria</h1>
+        <p class="cartel__frase">Comienza una nueva aventura en cada página</p>
+        <p class="cartel__texto">
+          Del <strong>07 al 14 de diciembre</strong> celebramos una semana dedicada a los libros con talleres de
+          escritura, ponencias de autores invitados y mesas redondas en la Biblioteca Municipal.
+        </p>
+        <div>
+          <q class="cartel__frase">Un libro debe ser el hacha que rompa el mar helado que llevamos dentro</q>
+          <cite class="cartel__texto">Franz Kafka</cite>
+        </div>
+      </section>
+      <section class="cartel__concurso" id="concurso">
+        <p class="cartel__etiqueta">Certamen Municipal · 2.500 € en premios</p>
+        <h2 class="cartel__subtitulo">I Concurso Literario «Villasecoya»</h2>
+        <p class="cartel__texto">
+          Participa con un increible relato, de 5 a 12 páginas, que enamore al municipio. Primer premio dotado con un
+          premio de <strong>1.800 € y publicación en la gaceta municipal</strong>. Plazo abierto hasta el 10 de
+          diciembre.
+        </p>
+      </section>
+      <section class="formulario cartel__formulario">
+        <h2 class="formulario__titulo">Inscripción</h2>
+        <form class="row g-3 needs-validation" novalidate>
+          <div class="col-12 col-md-6">
+            <label class="form-label" for="nombre">Nombre completo</label>
+            <input
+              class="form-control"
+              type="text"
+              id="nombre"
+              name="nombre"
+              placeholder=""
+              required
+            />
+            <div class="invalid-feedback">Introduce tu nombre completo.</div>
+          </div>
+          <div class="col-12 col-md-6">
+            <label class="form-label" for="email">Correo electrónico</label>
+            <input class="form-control" type="email" id="email" name="email" placeholder="" required />
+            <div class="invalid-feedback">Introduce un correo electrónico válido.</div>
+          </div>
+          <div class="col-12">
+            <label class="form-label" for="fecha">Fecha y actividad</label>
+            <select class="form-select" id="fecha" name="fecha" required>
+              <option value="" selected disabled>Selecciona una actividad</option>
+              <option>07 de diciembre — Ponencia inaugural</option>
+              <option>08 de diciembre - Taller de poesia</option>
+              <option>09 de diciembre — Taller de relato breve</option>
+              <option>10 de diciembre — Mesa redonda editorial</option>
+              <option>11 de diciembre - Taller de novela histórica</option>
+              <option>12 de diciembre — Entrega premios concurso</option>
+              <option>13 de diciembre - Mesa redonda relato infantil</option>
+            </select>
+            <div class="invalid-feedback">Selecciona una actividad.</div>
+          </div>
+          <div class="col-12 cartel__accion">
+            <button class="btn btn-primary" type="submit">Apuntarme</button>
+          </div>
+          <div class="col-12">
+            <div class="alert alert-success d-none" role="alert" data-confirmacion>
+              Tu inscripción se ha registrado correctamente.
+            </div>
+          </div>
+        </form>
+      </section>
+    </main>
+    <include src="./views/footer.html"></include>
   </body>
 </html>

@@ -1,0 +1,36 @@
+@use '../settings/variables';
+
+.navegacion {
+  & > .navegacion__lista {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.75rem;
+    list-style: none;
+  }
+
+  &__enlace {
+    color: var(--color-texto);
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+
+    &:hover {
+      color: var(--color-acento);
+    }
+  }
+
+  @media (max-width: variables.$bp-movil) {
+    inline-size: 100%;
+
+    & > .navegacion__lista {
+      justify-content: center;
+      gap: 0.75rem 1rem;
+    }
+
+    &__enlace {
+      font-size: 0.78rem;
+    }
+  }
+}

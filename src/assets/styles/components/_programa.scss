@@ -1,0 +1,250 @@
+@use '../settings/variables';
+@use '../tools/functions';
+
+@layer pagina-programa {
+  .programa {
+    container-type: inline-size;
+    container-name: programa;
+    --tono-dorado-oklch: oklch(76.5% 0.125 72);
+    --superficie-oklch: oklch(18% 0.018 55 / 0.88);
+    --borde-mezcla: color-mix(in oklch, var(--tono-dorado-oklch) 35%, transparent);
+    --fila-hover-oklch: color-mix(in oklch, var(--tono-dorado-oklch) 14%, oklch(16% 0.015 55));
+
+    inline-size: min(92vi, 1200px);
+    min-block-size: 72dvh;
+    margin-inline: auto;
+    padding-block: clamp(2rem, 5svh, 4rem);
+    padding-inline: clamp(1rem, 3vi, 2rem);
+
+    &__cabecera {
+      text-align: center;
+      margin-block-end: clamp(2rem, 4dvh, 3rem);
+    }
+
+    &__etiqueta {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--tono-dorado-oklch);
+      margin-block-end: 0.5vb;
+    }
+
+    &__titulo {
+      font-family: variables.$fuente-titulos;
+      font-size: functions.tamano-fluido(2.2rem, 3.4rem);
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--tono-dorado-oklch);
+      margin-block-end: 0.75vb;
+    }
+
+    &__intro {
+      max-inline-size: 62ch;
+      margin-inline: auto;
+      font-size: 0.98rem;
+    }
+
+    &__envoltorio {
+      --bs-body-bg: transparent;
+      --bs-emphasis-color: #{oklch(95% 0.015 80)};
+      --bs-emphasis-color-rgb: 247, 241, 230;
+      --bs-border-color: var(--borde-mezcla);
+
+      background-color: var(--superficie-oklch);
+      border: 1px solid var(--borde-mezcla);
+      border-block-start: 3px solid var(--tono-dorado-oklch);
+      border-radius: 6px;
+      padding: clamp(0.75rem, 2vi, 1.5rem);
+      margin-top: 3rem;
+
+      @media (min-width: variables.$bp-tablet) {
+        overflow: visible;
+      }
+    }
+
+    &__encabezado {
+      font-family: variables.$fuente-titulos;
+      font-size: 1.15rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: var(--tono-dorado-oklch);
+      border-block-end: 2px solid var(--tono-dorado-oklch);
+      padding-block: 1vb;
+    }
+
+    &__aviso-tabla {
+      display: none;
+      color: var(--color-texto-suave);
+      font-size: 0.8rem;
+      margin-block-end: 0.75rem;
+    }
+
+    &__celda {
+      padding-block: 1.2vb;
+      position: relative;
+    }
+
+    &__fecha {
+      color: var(--tono-dorado-oklch);
+      font-size: 1rem;
+    }
+
+    &__estado-fecha {
+      background-color: color-mix(in oklch, oklch(72% 0.14 150) 18%, oklch(16% 0.01 55));
+      color: oklch(84% 0.11 150);
+      border: 1px solid color-mix(in oklch, oklch(72% 0.14 150) 35%, transparent);
+      font-weight: 500;
+      font-size: 0.72rem;
+    }
+
+    &__insignia {
+      background-color: color-mix(in oklch, var(--tono-dorado-oklch) 22%, oklch(15% 0.01 55));
+      color: var(--tono-dorado-oklch);
+      border: 1px solid var(--borde-mezcla);
+      font-weight: 600;
+      letter-spacing: 0.04em;
+    }
+
+    &__formulario {
+      container-type: inline-size;
+      container-name: form-reserva;
+
+      --color-fondo-campo: hwb(28 8% 89%);
+      --color-texto-campo: hwb(38 92% 3%);
+      --color-acento-p3: color(display-p3 0.85 0.67 0.36);
+
+      color: var(--color-texto-campo);
+      padding: clamp(0.5rem, 2cqi, 1.25rem);
+    }
+
+    .form-label {
+      font-family: variables.$fuente-titulos;
+      font-size: clamp(1rem, 1.8cqi, 1.15rem);
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      color: var(--color-acento-p3);
+      margin-block-end: 0.35rem;
+    }
+
+    .form-control,
+    .form-select {
+      background-color: var(--color-fondo-campo);
+      color: var(--color-texto-campo);
+      border: 1px solid var(--borde-mezcla);
+      border-radius: 4px;
+      padding-block: 0.6rem;
+      padding-inline: clamp(0.75rem, 1.6cqi, 1rem);
+      color-scheme: dark;
+
+      &:focus {
+        background-color: hwb(28 11% 85%);
+        color: hwb(40 97% 1%);
+        border-color: var(--color-acento-p3);
+        box-shadow: 0 0 0 0.2rem color-mix(in oklch, var(--color-acento-p3) 25%, transparent);
+      }
+    }
+
+    .form-check-input {
+      background-color: var(--color-fondo-campo);
+      border-color: var(--borde-mezcla);
+      cursor: pointer;
+
+      &:checked {
+        background-color: var(--color-acento-p3);
+        border-color: var(--color-acento-p3);
+      }
+    }
+
+    .btn-primary {
+      background-color: var(--tono-dorado-oklch);
+      border-color: var(--tono-dorado-oklch);
+      color: oklch(15% 0.02 55);
+      font-weight: 700;
+      text-transform: uppercase;
+
+      &:hover {
+        background-color: color-mix(in oklch, var(--tono-dorado-oklch) 85%, #ffffff);
+        border-color: var(--tono-dorado-oklch);
+        color: oklch(15% 0.02 55);
+      }
+    }
+
+    &__rgpd {
+      background-color: color-mix(in oklch, var(--color-acento-p3) 8%, var(--color-fondo-campo));
+      border: 1px solid var(--borde-mezcla);
+      border-inline-start: 3px solid var(--color-acento-p3);
+      border-radius: 4px;
+      padding: clamp(0.85rem, 2.2cqi, 1.25rem);
+    }
+
+    &__rgpd-texto {
+      font-size: clamp(0.76rem, 1.3cqi, 0.84rem);
+      line-height: 1.5;
+      color: hwb(38 80% 15% / 0.85);
+    }
+
+    &__alerta-exito {
+      background-color: color-mix(in oklch, color(display-p3 0.25 0.78 0.52) 18%, var(--color-fondo-campo));
+      color: color(display-p3 0.62 0.94 0.76);
+      border: 1px solid color-mix(in oklch, color(display-p3 0.25 0.78 0.52) 40%, transparent);
+      border-radius: 4px;
+      font-size: 0.9rem;
+    }
+
+    @container form-reserva (max-width: 480px) {
+      .form-control,
+      .form-select {
+        font-size: 0.9rem;
+      }
+    }
+
+    @container programa (max-width: 610px) {
+      &__aviso-tabla {
+        display: block;
+      }
+    }
+
+    @container programa (max-width: 720px) {
+      &__envoltorio {
+        padding-inline: functions.px-a-rem(12);
+      }
+
+      &__cabecera {
+        margin-block-end: functions.px-a-rem(24);
+      }
+    }
+
+    &__enlace-inscripcion {
+      display: inline-flex;
+      align-items: center;
+      padding-block: 0.75rem;
+      padding-inline: 1.5rem;
+      background-color: var(--tono-dorado-oklch);
+      color: oklch(15% 0.02 55);
+      font-weight: 700;
+      text-transform: uppercase;
+      font-size: 0.85rem;
+      letter-spacing: 0.06em;
+      text-decoration: none;
+      border-radius: 4px;
+      cursor: pointer;
+
+      &:hover {
+        background-color: color-mix(in oklch, var(--tono-dorado-oklch) 85%, #ffffff);
+        color: oklch(15% 0.02 55);
+      }
+    }
+  }
+}
+
+.programa .form-select {
+  color: var(--color-texto-campo);
+  background-color: var(--color-fondo-campo);
+}
+
+.programa .form-select > * {
+  color: var(--color-texto-campo);
+  background-color: var(--color-fondo-campo);
+}
