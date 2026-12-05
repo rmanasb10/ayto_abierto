@@ -1,0 +1,45 @@
+@use '../settings/variables';
+
+.marca {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: var(--color-texto);
+  text-decoration: none;
+
+  &__logo {
+    width: 40px;
+    height: 40px;
+    color: var(--color-acento);
+  }
+
+  &__textos {
+    display: flex;
+    flex-direction: column;
+  }
+
+  &__ayuntamiento {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--color-acento);
+    font-weight: 700;
+  }
+
+  &__consejeria {
+    font-family: variables.$fuente-titulos;
+    font-size: 1.25rem;
+    font-weight: 700;
+  }
+
+  &--pequena {
+    .marca__logo {
+      width: 30px;
+      height: 30px;
+    }
+
+    .marca__consejeria {
+      font-size: 1rem;
+    }
+  }
+}

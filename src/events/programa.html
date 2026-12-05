@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Programa de Actividades — I Jornada Literaria de Villasecoya</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../assets/styles/main.scss" />
+    <script src="https://cdn.jsdelivr.net/npm/add-to-calendar-button@2" async defer></script>
+    <script type="module" src="../assets/scripts/main.js"></script>
+  </head>
+  <body class="pagina pagina--clara">
+    <include src="./views/header.html"></include>
+    <main class="programa">
+      <div class="programa__cabecera">
+        <p class="programa__etiqueta">07 - 14 de diciembre · Biblioteca Municipal</p>
+        <h1 class="programa__titulo">Programa de Actividades</h1>
+        <p class="programa__intro">
+          Consulta los horarios, espacios y ponentes de cada sesión y guarda directamente en tu agenda personal las actividades a las que desees asistir.
+        </p>
+      </div>
+      <div class="programa__envoltorio table-responsive">
+        <p class="programa__aviso-tabla">Desliza horizontalmente para consultar todas las columnas.</p>
+        <table class="table table-hover align-middle mb-0">
+          <thead>
+            <tr>
+              <th scope="col" class="programa__encabezado">
+                <i class="fa-regular fa-clock me-2" aria-hidden="true"></i>Fecha y Hora
+              </th>
+              <th scope="col" class="programa__encabezado">
+                <i class="fa-solid fa-book-open me-2" aria-hidden="true"></i>Actividad
+              </th>
+              <th scope="col" class="programa__encabezado">
+                <i class="fa-solid fa-user-pen me-2" aria-hidden="true"></i>Ponente / Coordina
+              </th>
+              <th scope="col" class="programa__encabezado">
+                <i class="fa-solid fa-location-dot me-2" aria-hidden="true"></i>Espacio
+              </th>
+              <th scope="col" class="programa__encabezado text-end">
+                <i class="fa-solid fa-bell me-2" aria-hidden="true"></i>Recordatorio
+              </th>
+            </tr>
+          </thead>
+          <tbody>
+            </tr>
+            <tr data-fecha-actividad="2026-12-07T19:00:00">
+              <td class="programa__celda">
+                <strong class="programa__fecha">07 de diciembre</strong>
+                <span class="d-block small opacity-75">19:00 — 20:30 h</span>
+                <span class="badge programa__estado-fecha mt-1"></span>
+              </td>
+              <td class="programa__celda">
+                <span class="badge programa__insignia mb-1">
+                  <i class="fa-solid fa-microphone-lines me-1" aria-hidden="true"></i>Ponencia
+                </span>
+                <div class="fw-semibold">Ponencia inaugural</div>
+              </td>
+              <td class="programa__celda">Clara Mendoza / Sofía Aranda</td>
+              <td class="programa__celda">Salón de Actos</td>
+              <td class="programa__celda text-end">
+                <add-to-calendar-button
+                  name="Ponencia inaugural — Clara Mendoza"
+                  description="Ponencia inaugural"
+                  startDate="2026-12-07"
+                  endDate="2026-12-07"
+                  startTime="19:00"
+                  endTime="20:30"
+                  timeZone="Europe/Madrid"
+                  location="Salón de Actos, Biblioteca Municipal"
+                  options="'Apple','Google','iCal','Outlook.com'"
+                  label="Añadir al calendario"
+                  buttonStyle="flat"
+                  lightMode="dark"
+                  size="2"
+                ></add-to-calendar-button>
+              </td>
+            </tr>
+            <tr data-fecha-actividad="2026-12-08T10:30:00">
+              <td class="programa__celda">
+                <strong class="programa__fecha">08 de diciembre</strong>
+                <span class="d-block small opacity-75">10:30 — 13:30 h</span>
+                <span class="badge programa__estado-fecha mt-1"></span>
+              </td>
+              <td class="programa__celda">
+                <span class="badge programa__insignia mb-1">
+                  <i class="fa-solid fa-feather-pointed me-1" aria-hidden="true"></i>Taller
+                </span>
+                <div class="fw-semibold">Taller de poesía</div>
+              </td>
+              <td class="programa__celda">Mateo Valdés</td>
+              <td class="programa__celda">Aula Taller 1</td>
+              <td class="programa__celda text-end">
+                <add-to-calendar-button
+                  name="Taller de poesía — Mateo Valdés"
+                  description="Taller de poesía"
+                  startDate="2026-12-08"
+                  endDate="2026-12-08"
+                  startTime="10:30"
+                  endTime="13:30"
+                  timeZone="Europe/Madrid"
+                  location="Aula Taller 1, Biblioteca Municipal"
+                  options="'Apple','Google','iCal','Outlook.com'"
+                  label="Añadir al calendario"
+                  buttonStyle="flat"
+                  lightMode="dark"
+                  size="2"
+                ></add-to-calendar-button>
+              </td>
+            </tr>
+            <tr data-fecha-actividad="2026-12-09T10:30:00">
+              <td class="programa__celda">
+                <strong class="programa__fecha">09 de diciembre</strong>
+                <span class="d-block small opacity-75">10:30 — 13:30 h</span>
+                <span class="badge programa__estado-fecha mt-1"></span>
+              </td>
+              <td class="programa__celda">
+                <span class="badge programa__insignia mb-1">
+                  <i class="fa-solid fa-feather-pointed me-1" aria-hidden="true"></i>Taller
+                </span>
+                <div class="fw-semibold">Taller de relato breve</div>
+              </td>
+              <td class="programa__celda">Sofía Aranda</td>
+              <td class="programa__celda">Aula Taller 2</td>
+              <td class="programa__celda text-end">
+                <add-to-calendar-button
+                  name="Taller de relato breve — Sofía Aranda"
+                  description="Taller de relato breve"
+                  startDate="2026-12-09"
+                  endDate="2026-12-09"
+                  startTime="10:30"
+                  endTime="13:30"
+                  timeZone="Europe/Madrid"
+                  location="Aula Taller 2, Biblioteca Municipal"
+                  options="'Apple','Google','iCal','Outlook.com'"
+                  label="Añadir al calendario"
+                  buttonStyle="flat"
+                  lightMode="dark"
+                  size="2"
+                ></add-to-calendar-button>
+              </td>
+            </tr>
+            <tr data-fecha-actividad="2026-12-10T19:00:00">
+              <td class="programa__celda">
+                <strong class="programa__fecha">10 de diciembre</strong>
+                <span class="d-block small opacity-75">19:00 — 21:00 h</span>
+                <span class="badge programa__estado-fecha mt-1"></span>
+              </td>
+              <td class="programa__celda">
+                <span class="badge programa__insignia mb-1">
+                  <i class="fa-solid fa-comments me-1" aria-hidden="true"></i>Mesa redonda
+                </span>
+                <div class="fw-semibold">Mesa redonda editorial</div>
+              </td>
+              <td class="programa__celda">Elena Salgado / Álvaro Benítez</td>
+              <td class="programa__celda">Sala de Lectura</td>
+              <td class="programa__celda text-end">
+                <add-to-calendar-button
+                  name="Mesa redonda editorial — Jornadas Literarias"
+                  description="Mesa redonda editorial"
+                  startDate="2026-12-10"
+                  endDate="2026-12-10"
+                  startTime="19:00"
+                  endTime="21:00"
+                  timeZone="Europe/Madrid"
+                  location="Sala de Lectura, Biblioteca Municipal"
+                  options="'Apple','Google','iCal','Outlook.com'"
+                  label="Añadir al calendario"
+                  buttonStyle="flat"
+                  lightMode="dark"
+                  size="2"
+                ></add-to-calendar-button>
+              </td>
+            </tr>
+            <tr data-fecha-actividad="2026-12-11T10:30:00">
+              <td class="programa__celda">
+                <strong class="programa__fecha">11 de diciembre</strong>
+                <span class="d-block small opacity-75">10:30 — 13:30 h</span>
+                <span class="badge programa__estado-fecha mt-1"></span>
+              </td>
+              <td class="programa__celda">
+                <span class="badge programa__insignia mb-1">
+                  <i class="fa-solid fa-feather-pointed me-1" aria-hidden="true"></i>Taller
+                </span>
+                <div class="fw-semibold">Taller de novela histórica</div>
+              </td>
+              <td class="programa__celda">Julián Cifuentes</td>
+              <td class="programa__celda">Aula Taller 2</td>
+              <td class="programa__celda text-end">
+                <add-to-calendar-button
+                  name="Taller de novela histórica — Julián Cifuentes"
+                  description="Taller de novela histórica"
+                  startDate="2026-12-11"
+                  endDate="2026-12-11"
+                  startTime="10:30"
+                  endTime="13:30"
+                  timeZone="Europe/Madrid"
+                  location="Aula Taller 2, Biblioteca Municipal"
+                  options="'Apple','Google','iCal','Outlook.com'"
+                  label="Añadir al calendario"
+                  buttonStyle="flat"
+                  lightMode="dark"
+                  size="2"
+                ></add-to-calendar-button>
+              </td>
+            </tr>
+            <tr data-fecha-actividad="2026-12-12T20:00:00">
+              <td class="programa__celda">
+                <strong class="programa__fecha">12 de diciembre</strong>
+                <span class="d-block small opacity-75">20:00 — 21:30 h</span>
+                <span class="badge programa__estado-fecha mt-1"></span>
+              </td>
+              <td class="programa__celda">
+                <span class="badge programa__insignia mb-1">
+                  <i class="fa-solid fa-award me-1" aria-hidden="true"></i>I Concurso
+                </span>
+                <div class="fw-semibold">Fallo y entrega de premios del Concurso Literario</div>
+              </td>
+              <td class="programa__celda">Elena Salgado / Sofía Aranda</td>
+              <td class="programa__celda">Auditorio Municipal</td>
+              <td class="programa__celda text-end">
+                <add-to-calendar-button
+                  name="Entrega de premios — Concurso Literario"
+                  description="Ceremonia de clausura y lectura del relato ganador."
+                  startDate="2026-12-12"
+                  endDate="2026-12-12"
+                  startTime="20:00"
+                  endTime="21:30"
+                  timeZone="Europe/Madrid"
+                  location="Auditorio Municipal"
+                  options="'Apple','Google','iCal','Outlook.com'"
+                  label="Añadir al calendario"
+                  buttonStyle="flat"
+                  lightMode="dark"
+                  size="2"
+                ></add-to-calendar-button>
+              </td>
+            </tr>
+            <tr data-fecha-actividad="2026-12-13T17:30:00">
+              <td class="programa__celda">
+                <strong class="programa__fecha">13 de diciembre</strong>
+                <span class="d-block small opacity-75">17:30 — 19:00 h</span>
+                <span class="badge programa__estado-fecha mt-1"></span>
+              </td>
+              <td class="programa__celda">
+                <span class="badge programa__insignia mb-1">
+                  <i class="fa-solid fa-feather-pointed me-1" aria-hidden="true"></i>Taller
+                </span>
+                <div class="fw-semibold">Taller de relato infantil</div>
+              </td>
+              <td class="programa__celda">Sofía Aranda</td>
+              <td class="programa__celda">Aula Taller 1</td>
+              <td class="programa__celda text-end">
+                <add-to-calendar-button
+                  name="Taller de relato infantil — Sofía Aranda"
+                  description="Taller de relato infantil"
+                  startDate="2026-12-13"
+                  endDate="2026-12-13"
+                  startTime="17:30"
+                  endTime="19:00"
+                  timeZone="Europe/Madrid"
+                  location="Aula Taller 1, Biblioteca Municipal"
+                  options="'Apple','Google','iCal','Outlook.com'"
+                  label="Añadir al calendario"
+                  buttonStyle="flat"
+                  lightMode="dark"
+                  size="2"
+                ></add-to-calendar-button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="programa__envoltorio">
+        <form class="programa__formulario needs-validation" id="form-reserva" novalidate>
+          <div class="row g-3">
+            <!-- Selección de Evento -->
+            <div class="col-12">
+              <label for="reserva-evento" class="form-label">
+                <i class="fa-solid fa-book-open me-2" aria-hidden="true"></i>Actividad / Evento
+              </label>
+              <select class="form-select" id="reserva-evento" name="evento" required>
+                <option value="" selected disabled>Selecciona una actividad del programa...</option>
+                <option value="ponencia">
+                  7 de diciembre — Ponencia inaugural
+                </option>
+                <option value="poesia">
+                  8 de diciembre — Taller de poesía
+                </option>
+                <option value="relato-breve">
+                  9 de diciembre - Taller de relato breve
+                </option>
+                <option value="mesa-editorial">
+                  10 de diciembre - Mesa redonda editorial
+                </option>
+                <option value="relato-historico">
+                  11 de diciembre - Taller de novela histórica
+                </option>
+                <option value="entrega-premios">
+                  12 de diciembre - Entrega premio concurso
+                </option>
+                <option value="relato-infantil">
+                  13 de diciembre - Taller de relato infantil
+                </option>
+              </select>
+              <div class="invalid-feedback">Por favor, selecciona la actividad a la que deseas asistir.</div>
+            </div>
+            <div class="col-12 col-md-6">
+              <label for="reserva-nombre" class="form-label">
+                <i class="fa-regular fa-user me-2" aria-hidden="true"></i>Nombre y apellidos
+              </label>
+              <input type="text" class="form-control" id="reserva-nombre" name="nombre" required />
+              <div class="invalid-feedback">Nombre y Apellidos.</div>
+            </div>
+            <div class="col-12 col-md-6">
+              <label for="reserva-email" class="form-label">
+                <i class="fa-regular fa-envelope me-2" aria-hidden="true"></i>Correo electrónico
+              </label>
+              <input type="email" class="form-control" id="reserva-email" name="email" required />
+              <div class="invalid-feedback">Introduce un correo electrónico válido.</div>
+            </div>
+            <div class="col-12 mt-4">
+              <div class="programa__rgpd">
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox" id="reserva-privacidad" name="privacidad" required />
+                  <label class="form-check-label small" for="reserva-privacidad">
+                    He leído y acepto la <strong>Política de Privacidad</strong> y el tratamiento de mis datos
+                    personales.
+                  </label>
+                  <div class="invalid-feedback">Debes aceptar el aviso de protección de datos para continuar.</div>
+                </div>
+                <p class="programa__rgpd-texto mb-0 mt-2">
+                  <i class="fa-solid fa-shield-halved me-1" aria-hidden="true"></i>
+                  <strong>Información básica sobre Protección de Datos (RGPD):</strong> El responsable del tratamiento
+                  es el Ayuntamiento de Villasecoya — Biblioteca Municipal. La finalidad es gestionar tu inscripción y
+                  el control de aforo de la I Jornada Literaria. Tus datos no se cederán a terceros salvo obligación
+                  legal y podrás ejercer tus derechos de acceso, rectificación y supresión escribiendo a
+                  <em>biblioteca@villasecoya.es</em>.
+                </p>
+              </div>
+            </div>
+            <!-- Botón de envío -->
+            <div class="col-12 text-center mt-4">
+              <button type="submit" class="btn btn-primary">
+                <i class="fa-solid fa-paper-plane me-2" aria-hidden="true"></i>Reservar plaza
+              </button>
+            </div>
+            <div class="col-12">
+              <div class="alert alert-success d-none" role="alert" data-confirmacion>
+                Tu reserva se ha registrado correctamente.
+              </div>
+            </div>
+          </div>
+        </form>
+      </div>
+    </main>
+    <include src="./views/footer.html"></include>
+  </body>
+</html>

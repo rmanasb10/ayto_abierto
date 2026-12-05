@@ -1,0 +1,30 @@
+@use '../settings/variables';
+
+.pie {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 2rem;
+
+  &__contenedor {
+    border-top: 1px solid var(--color-borde);
+    padding-top: 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+  }
+
+  @media (max-width: variables.$bp-movil) {
+    padding: 1.5rem 1rem;
+
+    &__contenedor {
+      justify-content: center;
+      text-align: center;
+    }
+
+    .navegacion {
+      inline-size: 100%;
+    }
+  }
+}

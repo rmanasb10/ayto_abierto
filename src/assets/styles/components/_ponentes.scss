@@ -1,0 +1,102 @@
+@use '../settings/variables';
+@use '../tools/mixins';
+@use '../tools/functions';
+
+.ponentes {
+  container-type: inline-size;
+  container-name: ponentes;
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 3.5rem 2rem;
+
+  &__reticula {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 2.5rem 2rem;
+  }
+
+  &__titulo {
+    font-family: variables.$fuente-titulos;
+    font-size: functions.tamano-fluido(2.25rem, 3rem);
+    font-weight: 700;
+    text-align: center;
+    color: var(--color-acento);
+    margin-bottom: 3rem;
+  }
+}
+
+.tarjeta-ponente {
+  flex: 1 1 calc(33.333% - 1.5rem);
+  min-width: 260px;
+  max-width: calc(33.333% - 1.35rem);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+
+  &__retrato {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    background-color: var(--color-superficie);
+    border-radius: 6px;
+    overflow: hidden;
+    margin-bottom: 1.1rem;
+  }
+
+  &__imagen {
+    width: 100%;
+    height: 100%;
+    object-fit: scale-down;
+    display: block;
+  }
+
+  &__nombre {
+    font-family: variables.$fuente-titulos;
+    font-size: 1.45rem;
+    font-weight: 700;
+    color: var(--color-acento);
+    margin-bottom: 0.45rem;
+  }
+
+  &__descripcion {
+    font-size: 0.9rem;
+    color: var(--color-texto-suave);
+    max-width: 30ch;
+  }
+
+  @include mixins.responder-a(variables.$bp-escritorio) {
+    flex: 1 1 calc(50% - 1rem);
+    max-width: calc(50% - 1rem);
+  }
+
+  @include mixins.responder-a(variables.$bp-movil) {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+}
+
+@container ponentes (max-width: 700px) {
+  .ponentes__reticula {
+    gap: functions.px-a-rem(24);
+  }
+
+  .tarjeta-ponente {
+    flex-basis: 100%;
+    max-width: 100%;
+  }
+}
+
+@media (max-width: variables.$bp-movil) {
+  .ponentes {
+    padding: 2.5rem 1rem;
+  }
+
+  .ponentes__titulo {
+    margin-block-end: 2rem;
+  }
+
+  .tarjeta-ponente {
+    min-width: 0;
+  }
+}

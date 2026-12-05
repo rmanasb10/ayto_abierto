@@ -1,0 +1,12 @@
+@use 'sass:math';
+
+@function px-a-rem($pixels) {
+  @return math.div($pixels, 16) * 1rem;
+}
+
+@function tamano-fluido($minimo, $maximo, $minimo-viewport: 20rem, $maximo-viewport: 75rem) {
+  $desarrollo: math.div($maximo - $minimo, $maximo-viewport - $minimo-viewport);
+  $interseccion: $minimo - ($desarrollo * $minimo-viewport);
+
+  @return clamp($minimo, $interseccion + (100vi * $desarrollo), $maximo);
+}

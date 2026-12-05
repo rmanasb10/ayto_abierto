@@ -1,0 +1,5 @@
+@mixin responder-a($breakpoint) {
+  @media (max-width: $breakpoint) {
+    @content;
+  }
+}

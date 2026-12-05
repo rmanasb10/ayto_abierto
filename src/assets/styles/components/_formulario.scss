@@ -1,0 +1,49 @@
+@use '../settings/variables';
+
+.formulario {
+  background-color: var(--color-superficie);
+  border: 1px solid var(--color-borde);
+  border-top: 3px solid var(--color-acento);
+  padding: 1.5rem 2rem;
+
+  &__titulo {
+    font-family: variables.$fuente-titulos;
+    font-size: 1.65rem;
+    margin-bottom: 1rem;
+  }
+
+  &__grupo {
+    flex: 1 1 180px;
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+  }
+
+  &__etiqueta {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+  }
+
+  &__entrada {
+    padding: 0.65rem 0.8rem;
+    background-color: var(--color-fondo);
+    border: 1px solid var(--color-borde);
+    color: var(--color-texto);
+    font-family: variables.$fuente-texto;
+  }
+
+  &__boton {
+    padding: 0.7rem 1.4rem;
+    background-color: var(--color-acento);
+    border: none;
+    color: var(--color-fondo);
+    font-weight: 700;
+    text-transform: uppercase;
+    cursor: pointer;
+
+    &:hover {
+      opacity: 0.9;
+    }
+  }
+}

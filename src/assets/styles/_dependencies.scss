@@ -5,3 +5,15 @@
 
 // @import "some-node-module";
 // @import "@some-company/some-node-module";
+@use 'bootstrap/scss/bootstrap' with (
+  $primary: #b87a2e,
+  $border-radius: 0.35rem,
+  $border-radius-sm: 0.25rem,
+  $border-radius-lg: 0.5rem,
+  $font-family-sans-serif: (
+    'Plus Jakarta Sans',
+    sans-serif,
+  )
+);
+
+@import '../../../node_modules/@fortawesome/fontawesome-free/css/all.css';

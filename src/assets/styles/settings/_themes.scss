@@ -1,0 +1,19 @@
+@use 'variables';
+
+.pagina--inicio {
+  --color-fondo: #{variables.$color-fondo-oscuro};
+  --color-superficie: #{variables.$color-caja-oscuro};
+  --color-texto: #{variables.$color-texto-oscuro};
+  --color-texto-suave: #{variables.$color-texto-oscuro};
+  --color-acento: #{variables.$color-acento-oscuro};
+  --color-borde: #{variables.$color-borde-oscuro};
+}
+
+.pagina--clara {
+  --color-fondo: #{variables.$color-fondo-claro};
+  --color-superficie: #{variables.$color-superficie-claro};
+  --color-texto: #{variables.$color-texto-claro};
+  --color-texto-suave: #{variables.$color-texto-suave-claro};
+  --color-acento: #{variables.$color-acento-claro};
+  --color-borde: #{variables.$color-borde-claro};
+}

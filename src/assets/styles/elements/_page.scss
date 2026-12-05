@@ -1,0 +1,14 @@
+@use '../settings/variables';
+
+@media (min-width: variables.$bp-tablet) and (max-width: 1024px) {
+  :root {
+    font-size: 125%;
+  }
+}
+
+.pagina {
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+  font-family: variables.$fuente-texto;
+  line-height: 1.5;
+}
